@@ -1,0 +1,14 @@
+Beater - MIDI solenoid driver board
+Copyright (c) 2026 Luis Fausto Pérez Málaga
+
+This repository uses two licences.
+
+Hardware, laser-cut parts, images and documentation
+(everything outside `firmware/`):
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Firmware (`firmware/`):
+GNU General Public License v3.0, see `firmware/LICENSE`
+
+Third-party material keeps its own licence. See the Credits section of README.md.
