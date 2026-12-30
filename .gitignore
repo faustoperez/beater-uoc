@@ -1,1 +1,5 @@
 .DS_Store
+.history/
+*.kicad_prl
+*-backups/
+fp-info-cache
